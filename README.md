@@ -18,7 +18,7 @@ A designed business card
   <p class="designation">Software Engineer</p>
   <p class="company">Outlook</p>
   <hr>
-  <p>Email Address:Arfolabihezekiah111@outlook.com</p>
+  <p>Email Address:Afolabihezekiah111@outlook.com</p>
   <p>+2348073393674</p>
   <a class="portfolio-link" href="www.outlookplc.com">Portfolio</a>
   <hr>
